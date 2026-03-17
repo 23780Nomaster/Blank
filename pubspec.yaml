@@ -1,0 +1,35 @@
+name: num_life
+description: A gamified productivity app tracking HP, MP, and SAN.
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # State Management
+  provider: ^6.0.5
+  # Local Storage
+  shared_preferences: ^2.2.0
+  # Data Modeling
+  json_annotation: ^4.8.1
+  # UI/UX util
+  google_fonts: ^5.1.0
+  percent_indicator: ^4.2.3
+  fl_chart: ^0.63.0
+  # Date time
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  json_serializable: ^6.7.1
+  build_runner: ^2.4.6
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
